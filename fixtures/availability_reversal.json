@@ -1,0 +1,1511 @@
+{
+  "issuers": [
+    {
+      "issuer": "issuer_north",
+      "display_name": "Synthetic issuer_north"
+    },
+    {
+      "issuer": "issuer_south",
+      "display_name": "Synthetic issuer_south"
+    }
+  ],
+  "messages": [
+    {
+      "version": 1,
+      "event_id": "issuer_north:asset-001:register",
+      "issuer": "issuer_north",
+      "sequence": 1,
+      "asset_id": "asset-001",
+      "revision": 1,
+      "operation": "register",
+      "effective_at": "2026-01-01T00:00:00Z",
+      "payload": {
+        "title": "Synthetic standardized comparison dataset",
+        "holder": "holder_alpha",
+        "dataset_fingerprint": "060ffb5ea4c0f98795786774729a718e02f07418bcb45e55eb69c72ed00e5647",
+        "scope": {
+          "purposes": [
+            "research"
+          ],
+          "regions": [
+            "CN"
+          ],
+          "rights": [
+            "hold",
+            "process"
+          ],
+          "expires_at": "2027-01-01T00:00:00Z"
+        },
+        "evidence": [
+          {
+            "kind": "synthetic_agreement",
+            "sha256": "903fcdfc684c235b11814ed4c3550d7f35e1696b097e27e3c0cd3cf53b1a8a84"
+          }
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "event_id": "issuer_north:asset-002:register",
+      "issuer": "issuer_north",
+      "sequence": 2,
+      "asset_id": "asset-002",
+      "revision": 1,
+      "operation": "register",
+      "effective_at": "2026-01-01T00:00:00Z",
+      "payload": {
+        "title": "Synthetic standardized comparison dataset",
+        "holder": "holder_alpha",
+        "dataset_fingerprint": "6eed3ba097a3dd04f51772b4d4b75be82142df5f9e15d7680f063bca99acc750",
+        "scope": {
+          "purposes": [
+            "research"
+          ],
+          "regions": [
+            "CN"
+          ],
+          "rights": [
+            "hold",
+            "process"
+          ],
+          "expires_at": "2027-01-01T00:00:00Z"
+        },
+        "evidence": [
+          {
+            "kind": "synthetic_agreement",
+            "sha256": "7fd7477ed3d08576051d0e3217ca9f7c2e8764e477aa4d70cf0ab7c1639d2801"
+          }
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "event_id": "issuer_north:asset-003:register",
+      "issuer": "issuer_north",
+      "sequence": 3,
+      "asset_id": "asset-003",
+      "revision": 1,
+      "operation": "register",
+      "effective_at": "2026-01-01T00:00:00Z",
+      "payload": {
+        "title": "Synthetic standardized comparison dataset",
+        "holder": "holder_alpha",
+        "dataset_fingerprint": "3d06d4cfe0bd1784d91e3c3d1eb2c2d2f9587112674d12807645ad6ba2e11c5e",
+        "scope": {
+          "purposes": [
+            "research"
+          ],
+          "regions": [
+            "CN"
+          ],
+          "rights": [
+            "hold",
+            "process"
+          ],
+          "expires_at": "2027-01-01T00:00:00Z"
+        },
+        "evidence": [
+          {
+            "kind": "synthetic_agreement",
+            "sha256": "ba900c57e2986624b9eeeca990002b78790d2678a2e922bb8e2c572611f29941"
+          }
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "event_id": "issuer_north:asset-004:register",
+      "issuer": "issuer_north",
+      "sequence": 4,
+      "asset_id": "asset-004",
+      "revision": 1,
+      "operation": "register",
+      "effective_at": "2026-01-01T00:00:00Z",
+      "payload": {
+        "title": "Synthetic standardized comparison dataset",
+        "holder": "holder_alpha",
+        "dataset_fingerprint": "a73a68db91a307e8050f548986f381293a834636039b3dcf5f817cb289c277ef",
+        "scope": {
+          "purposes": [
+            "research"
+          ],
+          "regions": [
+            "CN"
+          ],
+          "rights": [
+            "hold",
+            "process"
+          ],
+          "expires_at": "2027-01-01T00:00:00Z"
+        },
+        "evidence": [
+          {
+            "kind": "synthetic_agreement",
+            "sha256": "245a6eea22626c96a9cae8640b35e1e3ec4247d9dbe317ca15c8406b74aed8c3"
+          }
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "event_id": "issuer_north:asset-005:register",
+      "issuer": "issuer_north",
+      "sequence": 5,
+      "asset_id": "asset-005",
+      "revision": 1,
+      "operation": "register",
+      "effective_at": "2026-01-01T00:00:00Z",
+      "payload": {
+        "title": "Synthetic standardized comparison dataset",
+        "holder": "holder_alpha",
+        "dataset_fingerprint": "3af69b91a6977613d4eac246b3f105e7c7e294b39e65cf72aec2baf81a0a12ff",
+        "scope": {
+          "purposes": [
+            "research"
+          ],
+          "regions": [
+            "CN"
+          ],
+          "rights": [
+            "hold",
+            "process"
+          ],
+          "expires_at": "2027-01-01T00:00:00Z"
+        },
+        "evidence": [
+          {
+            "kind": "synthetic_agreement",
+            "sha256": "1663b18f11269f8e39bd2172d6dcf3a82cd43bd4981feca91241c142ccaa2a9d"
+          }
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "event_id": "issuer_north:asset-006:register",
+      "issuer": "issuer_north",
+      "sequence": 6,
+      "asset_id": "asset-006",
+      "revision": 1,
+      "operation": "register",
+      "effective_at": "2026-01-01T00:00:00Z",
+      "payload": {
+        "title": "Synthetic standardized comparison dataset",
+        "holder": "holder_alpha",
+        "dataset_fingerprint": "1ebd675757f4e440be4e4da8b8a00322bf1515607df6be72f7f060d9a808495b",
+        "scope": {
+          "purposes": [
+            "research"
+          ],
+          "regions": [
+            "CN"
+          ],
+          "rights": [
+            "hold",
+            "process"
+          ],
+          "expires_at": "2027-01-01T00:00:00Z"
+        },
+        "evidence": [
+          {
+            "kind": "synthetic_agreement",
+            "sha256": "3ed7daa40ca41f64b2d4fc58f043ae4d83d844bbc43df6d04e79bb10c529e663"
+          }
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "event_id": "issuer_north:asset-007:register",
+      "issuer": "issuer_north",
+      "sequence": 7,
+      "asset_id": "asset-007",
+      "revision": 1,
+      "operation": "register",
+      "effective_at": "2026-01-01T00:00:00Z",
+      "payload": {
+        "title": "Synthetic standardized comparison dataset",
+        "holder": "holder_alpha",
+        "dataset_fingerprint": "6be12111ed285bd407fa82a453a0d60b9097b9c3ed11763f204dd8ad01ae5c2a",
+        "scope": {
+          "purposes": [
+            "research"
+          ],
+          "regions": [
+            "CN"
+          ],
+          "rights": [
+            "hold",
+            "process"
+          ],
+          "expires_at": "2027-01-01T00:00:00Z"
+        },
+        "evidence": [
+          {
+            "kind": "synthetic_agreement",
+            "sha256": "663a7aeae1baedd424186d515a3db7c0574c84cd90874056dd2664914cc6df4f"
+          }
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "event_id": "issuer_north:asset-008:register",
+      "issuer": "issuer_north",
+      "sequence": 8,
+      "asset_id": "asset-008",
+      "revision": 1,
+      "operation": "register",
+      "effective_at": "2026-01-01T00:00:00Z",
+      "payload": {
+        "title": "Synthetic standardized comparison dataset",
+        "holder": "holder_alpha",
+        "dataset_fingerprint": "b4e01f8e54d7e44a26b78f24cc17e2eb64dce499efa71b932bfee9fd85f2900e",
+        "scope": {
+          "purposes": [
+            "research"
+          ],
+          "regions": [
+            "CN"
+          ],
+          "rights": [
+            "hold",
+            "process"
+          ],
+          "expires_at": "2027-01-01T00:00:00Z"
+        },
+        "evidence": [
+          {
+            "kind": "synthetic_agreement",
+            "sha256": "1d3cdb84589bbd9cc9ca904446abfb32a6df2e29af1f2c924c56f53cb9a4acd0"
+          }
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "event_id": "issuer_north:asset-009:register",
+      "issuer": "issuer_north",
+      "sequence": 9,
+      "asset_id": "asset-009",
+      "revision": 1,
+      "operation": "register",
+      "effective_at": "2026-01-01T00:00:00Z",
+      "payload": {
+        "title": "Synthetic standardized comparison dataset",
+        "holder": "holder_beta",
+        "dataset_fingerprint": "968261ee06fbdc5f6f298f0edfe957bd0974d1530158091b694e02291fafc8d4",
+        "scope": {
+          "purposes": [
+            "research"
+          ],
+          "regions": [
+            "CN"
+          ],
+          "rights": [
+            "hold",
+            "process"
+          ],
+          "expires_at": "2027-01-01T00:00:00Z"
+        },
+        "evidence": [
+          {
+            "kind": "synthetic_agreement",
+            "sha256": "5ee63ae2bf60d8d3085c86e64dcccc065a56ff29407aa2144cfc63aad5283e4a"
+          }
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "event_id": "issuer_north:asset-010:register",
+      "issuer": "issuer_north",
+      "sequence": 10,
+      "asset_id": "asset-010",
+      "revision": 1,
+      "operation": "register",
+      "effective_at": "2026-01-01T00:00:00Z",
+      "payload": {
+        "title": "Synthetic standardized comparison dataset",
+        "holder": "holder_beta",
+        "dataset_fingerprint": "1a194d00c5752a69c6ead52a35aeb034f2706630591a9294332d69c6303f7fcf",
+        "scope": {
+          "purposes": [
+            "research"
+          ],
+          "regions": [
+            "CN"
+          ],
+          "rights": [
+            "hold",
+            "process"
+          ],
+          "expires_at": "2027-01-01T00:00:00Z"
+        },
+        "evidence": [
+          {
+            "kind": "synthetic_agreement",
+            "sha256": "7d715b26592a6a885edfe235e4186b2dc6ff7f38a161435f40c90b372c5b312e"
+          }
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "event_id": "issuer_north:asset-011:register",
+      "issuer": "issuer_north",
+      "sequence": 11,
+      "asset_id": "asset-011",
+      "revision": 1,
+      "operation": "register",
+      "effective_at": "2026-01-01T00:00:00Z",
+      "payload": {
+        "title": "Synthetic standardized comparison dataset",
+        "holder": "holder_beta",
+        "dataset_fingerprint": "9bc4e1ef64d5b234d95442710031cd0b82f75eccd3a252b8e595bedc17a90603",
+        "scope": {
+          "purposes": [
+            "research"
+          ],
+          "regions": [
+            "CN"
+          ],
+          "rights": [
+            "hold",
+            "process"
+          ],
+          "expires_at": "2027-01-01T00:00:00Z"
+        },
+        "evidence": [
+          {
+            "kind": "synthetic_agreement",
+            "sha256": "4d3328c261fe4f37b781ca0a419b1b606e4fafc03a667fc3ee620bddc7ec5aa6"
+          }
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "event_id": "issuer_north:asset-012:register",
+      "issuer": "issuer_north",
+      "sequence": 12,
+      "asset_id": "asset-012",
+      "revision": 1,
+      "operation": "register",
+      "effective_at": "2026-01-01T00:00:00Z",
+      "payload": {
+        "title": "Synthetic standardized comparison dataset",
+        "holder": "holder_beta",
+        "dataset_fingerprint": "c3b8eef49bec2533b74133ee3e43eedb13cb79afe5e198ce8e8d09e6ccc4bc30",
+        "scope": {
+          "purposes": [
+            "research"
+          ],
+          "regions": [
+            "CN"
+          ],
+          "rights": [
+            "hold",
+            "process"
+          ],
+          "expires_at": "2027-01-01T00:00:00Z"
+        },
+        "evidence": [
+          {
+            "kind": "synthetic_agreement",
+            "sha256": "7051f752eddb33d69031f93e9e4677d7eba7d2f770488169249bf1cc7f672850"
+          }
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "event_id": "issuer_south:asset-001:register",
+      "issuer": "issuer_south",
+      "sequence": 1,
+      "asset_id": "asset-001",
+      "revision": 1,
+      "operation": "register",
+      "effective_at": "2026-01-01T00:00:00Z",
+      "payload": {
+        "title": "Synthetic standardized comparison dataset",
+        "holder": "holder_alpha",
+        "dataset_fingerprint": "08c462a6d838188ac234e1c3c2194ce729c9ae5ec4141621bcb53ce987f1645d",
+        "scope": {
+          "purposes": [
+            "research"
+          ],
+          "regions": [
+            "CN"
+          ],
+          "rights": [
+            "hold",
+            "process"
+          ],
+          "expires_at": "2027-01-01T00:00:00Z"
+        },
+        "evidence": [
+          {
+            "kind": "synthetic_agreement",
+            "sha256": "3dd94ea4ad89cf36b8f9d529fa36f1e883a50225c4dbe3bba1d4d0a2d20555f3"
+          }
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "event_id": "issuer_south:asset-002:register",
+      "issuer": "issuer_south",
+      "sequence": 2,
+      "asset_id": "asset-002",
+      "revision": 1,
+      "operation": "register",
+      "effective_at": "2026-01-01T00:00:00Z",
+      "payload": {
+        "title": "Synthetic standardized comparison dataset",
+        "holder": "holder_alpha",
+        "dataset_fingerprint": "d6f53b5348dee4a6a91689c26d05926aab21bf7045bcd83aef701d5a7bd26999",
+        "scope": {
+          "purposes": [
+            "research"
+          ],
+          "regions": [
+            "CN"
+          ],
+          "rights": [
+            "hold",
+            "process"
+          ],
+          "expires_at": "2027-01-01T00:00:00Z"
+        },
+        "evidence": [
+          {
+            "kind": "synthetic_agreement",
+            "sha256": "d9d498e370641a014463ccd7f9d8adc697d584552ea61e13c5ce961088ef1f21"
+          }
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "event_id": "issuer_south:asset-003:register",
+      "issuer": "issuer_south",
+      "sequence": 3,
+      "asset_id": "asset-003",
+      "revision": 1,
+      "operation": "register",
+      "effective_at": "2026-01-01T00:00:00Z",
+      "payload": {
+        "title": "Synthetic standardized comparison dataset",
+        "holder": "holder_alpha",
+        "dataset_fingerprint": "2bc8d33cb1ff7a89e03ed741a84da9f598c0dc8477be1cb2ad3231a4cfdfc7fe",
+        "scope": {
+          "purposes": [
+            "research"
+          ],
+          "regions": [
+            "CN"
+          ],
+          "rights": [
+            "hold",
+            "process"
+          ],
+          "expires_at": "2027-01-01T00:00:00Z"
+        },
+        "evidence": [
+          {
+            "kind": "synthetic_agreement",
+            "sha256": "caf298ab0c4929d0ad69943eb3ed3cb06615afdb2888640b592a8ea9241077fc"
+          }
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "event_id": "issuer_south:asset-004:register",
+      "issuer": "issuer_south",
+      "sequence": 4,
+      "asset_id": "asset-004",
+      "revision": 1,
+      "operation": "register",
+      "effective_at": "2026-01-01T00:00:00Z",
+      "payload": {
+        "title": "Synthetic standardized comparison dataset",
+        "holder": "holder_alpha",
+        "dataset_fingerprint": "98a98d59ae93c7f18382afc3cf5b14cd0d88aa3be6890a60506a5520e32d553f",
+        "scope": {
+          "purposes": [
+            "research"
+          ],
+          "regions": [
+            "CN"
+          ],
+          "rights": [
+            "hold",
+            "process"
+          ],
+          "expires_at": "2027-01-01T00:00:00Z"
+        },
+        "evidence": [
+          {
+            "kind": "synthetic_agreement",
+            "sha256": "41198a8c659c1bbd4a9444a12b4ebfc3988905b3725fc19e16808cde288e0327"
+          }
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "event_id": "issuer_south:asset-005:register",
+      "issuer": "issuer_south",
+      "sequence": 5,
+      "asset_id": "asset-005",
+      "revision": 1,
+      "operation": "register",
+      "effective_at": "2026-01-01T00:00:00Z",
+      "payload": {
+        "title": "Synthetic standardized comparison dataset",
+        "holder": "holder_alpha",
+        "dataset_fingerprint": "51c98ef0e98efaa17634a7783c3a44c3999d5ce25e1877d998b3f40e381166f7",
+        "scope": {
+          "purposes": [
+            "research"
+          ],
+          "regions": [
+            "CN"
+          ],
+          "rights": [
+            "hold",
+            "process"
+          ],
+          "expires_at": "2026-03-15T00:00:00Z"
+        },
+        "evidence": [
+          {
+            "kind": "synthetic_agreement",
+            "sha256": "2d7afd470ebcb48d2d2ba4f090bf8b2d4661a082de5932e05a55cb7a5418830e"
+          }
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "event_id": "issuer_south:asset-006:register",
+      "issuer": "issuer_south",
+      "sequence": 6,
+      "asset_id": "asset-006",
+      "revision": 1,
+      "operation": "register",
+      "effective_at": "2026-01-01T00:00:00Z",
+      "payload": {
+        "title": "Synthetic standardized comparison dataset",
+        "holder": "holder_beta",
+        "dataset_fingerprint": "3f5169592066c385d3daf8827e0ba94ba603a51704375ccce5f73741f7364825",
+        "scope": {
+          "purposes": [
+            "research"
+          ],
+          "regions": [
+            "CN"
+          ],
+          "rights": [
+            "hold",
+            "process"
+          ],
+          "expires_at": "2027-01-01T00:00:00Z"
+        },
+        "evidence": [
+          {
+            "kind": "synthetic_agreement",
+            "sha256": "a796287d2bb606043da671b2fae3a282a64d92015eff4aeaf84abb9e7558f356"
+          }
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "event_id": "issuer_south:asset-007:register",
+      "issuer": "issuer_south",
+      "sequence": 7,
+      "asset_id": "asset-007",
+      "revision": 1,
+      "operation": "register",
+      "effective_at": "2026-01-01T00:00:00Z",
+      "payload": {
+        "title": "Synthetic standardized comparison dataset",
+        "holder": "holder_beta",
+        "dataset_fingerprint": "32a017cd5e2b235b9a5ce355a762184beb7d45ce325c187bd388d3c06c96b35e",
+        "scope": {
+          "purposes": [
+            "research"
+          ],
+          "regions": [
+            "CN"
+          ],
+          "rights": [
+            "hold",
+            "process"
+          ],
+          "expires_at": "2027-01-01T00:00:00Z"
+        },
+        "evidence": [
+          {
+            "kind": "synthetic_agreement",
+            "sha256": "50bd127082a599b577efb70c5571798374731acca6e6d23af61c40bdc4c459e0"
+          }
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "event_id": "issuer_south:asset-008:register",
+      "issuer": "issuer_south",
+      "sequence": 8,
+      "asset_id": "asset-008",
+      "revision": 1,
+      "operation": "register",
+      "effective_at": "2026-01-01T00:00:00Z",
+      "payload": {
+        "title": "Synthetic standardized comparison dataset",
+        "holder": "holder_beta",
+        "dataset_fingerprint": "53b679bda6ddef4b51ae23049e99fb6eafe8bb4ebd245e48ce01a01586c2fd6b",
+        "scope": {
+          "purposes": [
+            "research"
+          ],
+          "regions": [
+            "CN"
+          ],
+          "rights": [
+            "hold",
+            "process"
+          ],
+          "expires_at": "2027-01-01T00:00:00Z"
+        },
+        "evidence": [
+          {
+            "kind": "synthetic_agreement",
+            "sha256": "d2cedcc2c5ed8bac478ff5bf516228040973cdceb7172fb1a1672f1ba725bae1"
+          }
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "event_id": "issuer_south:asset-009:register",
+      "issuer": "issuer_south",
+      "sequence": 9,
+      "asset_id": "asset-009",
+      "revision": 1,
+      "operation": "register",
+      "effective_at": "2026-01-01T00:00:00Z",
+      "payload": {
+        "title": "Synthetic standardized comparison dataset",
+        "holder": "holder_beta",
+        "dataset_fingerprint": "054212f9d9ac206878ae9e93e2efae28300403f0978c140f0b8469bbe05c1fd4",
+        "scope": {
+          "purposes": [
+            "research"
+          ],
+          "regions": [
+            "CN"
+          ],
+          "rights": [
+            "hold",
+            "process"
+          ],
+          "expires_at": "2027-01-01T00:00:00Z"
+        },
+        "evidence": [
+          {
+            "kind": "synthetic_agreement",
+            "sha256": "e309374e4f1b5d95184543eb3e176541bc3f1fdf66a056389105464d3dd3746e"
+          }
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "event_id": "issuer_south:asset-010:register",
+      "issuer": "issuer_south",
+      "sequence": 10,
+      "asset_id": "asset-010",
+      "revision": 1,
+      "operation": "register",
+      "effective_at": "2026-01-01T00:00:00Z",
+      "payload": {
+        "title": "Synthetic standardized comparison dataset",
+        "holder": "holder_beta",
+        "dataset_fingerprint": "be32789004712be449712f5cab3ce3eecf88e7e0606ccb861f5b6f707508ebc0",
+        "scope": {
+          "purposes": [
+            "research"
+          ],
+          "regions": [
+            "CN"
+          ],
+          "rights": [
+            "hold",
+            "process"
+          ],
+          "expires_at": "2027-01-01T00:00:00Z"
+        },
+        "evidence": [
+          {
+            "kind": "synthetic_agreement",
+            "sha256": "b871b065d3b145cb3ca4d976a491e6df6352a7f93b2e943caa9a3fe30fff01b0"
+          }
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "event_id": "issuer_south:asset-011:register",
+      "issuer": "issuer_south",
+      "sequence": 11,
+      "asset_id": "asset-011",
+      "revision": 1,
+      "operation": "register",
+      "effective_at": "2026-01-01T00:00:00Z",
+      "payload": {
+        "title": "Synthetic standardized comparison dataset",
+        "holder": "holder_beta",
+        "dataset_fingerprint": "d0b0875d5287e3526112665482548f990b657b1b274b1fecc5ece20c61c38f83",
+        "scope": {
+          "purposes": [
+            "research"
+          ],
+          "regions": [
+            "CN"
+          ],
+          "rights": [
+            "hold",
+            "process"
+          ],
+          "expires_at": "2027-01-01T00:00:00Z"
+        },
+        "evidence": [
+          {
+            "kind": "synthetic_agreement",
+            "sha256": "d1f7df7ff9c2485fd0ceb5438f7e2b06470a70ad0b1a85ad2b4a1e85291dafbc"
+          }
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "event_id": "issuer_south:asset-012:register",
+      "issuer": "issuer_south",
+      "sequence": 12,
+      "asset_id": "asset-012",
+      "revision": 1,
+      "operation": "register",
+      "effective_at": "2026-01-01T00:00:00Z",
+      "payload": {
+        "title": "Synthetic standardized comparison dataset",
+        "holder": "holder_beta",
+        "dataset_fingerprint": "f0501231989802f63e05b9a76e39e0e801443385809736c48e141a16c427ebac",
+        "scope": {
+          "purposes": [
+            "research"
+          ],
+          "regions": [
+            "CN"
+          ],
+          "rights": [
+            "hold",
+            "process"
+          ],
+          "expires_at": "2027-01-01T00:00:00Z"
+        },
+        "evidence": [
+          {
+            "kind": "synthetic_agreement",
+            "sha256": "47ce709397d7bd0fcac47682acfb762052a77451b30f4bd114419a88b2dc0e69"
+          }
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "event_id": "issuer_south:asset-013:register",
+      "issuer": "issuer_south",
+      "sequence": 13,
+      "asset_id": "asset-013",
+      "revision": 1,
+      "operation": "register",
+      "effective_at": "2026-01-01T00:00:00Z",
+      "payload": {
+        "title": "Synthetic standardized comparison dataset",
+        "holder": "holder_beta",
+        "dataset_fingerprint": "f5dbd4089fe75579fa6439300891efae256cff2aa1bc777ce00e051af40634ae",
+        "scope": {
+          "purposes": [
+            "research"
+          ],
+          "regions": [
+            "CN"
+          ],
+          "rights": [
+            "hold",
+            "process"
+          ],
+          "expires_at": "2027-01-01T00:00:00Z"
+        },
+        "evidence": [
+          {
+            "kind": "synthetic_agreement",
+            "sha256": "0fac2427188994ce19ed6abbdb8acba89198d5c2c0a5ef5dc4987e8886433422"
+          }
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "event_id": "issuer_north:asset-005:suspend",
+      "issuer": "issuer_north",
+      "sequence": 13,
+      "asset_id": "asset-005",
+      "revision": 2,
+      "operation": "suspend",
+      "effective_at": "2026-01-02T00:00:00Z",
+      "payload": {
+        "reason": "Synthetic operator action"
+      }
+    },
+    {
+      "version": 1,
+      "event_id": "issuer_north:asset-006:suspend",
+      "issuer": "issuer_north",
+      "sequence": 14,
+      "asset_id": "asset-006",
+      "revision": 2,
+      "operation": "suspend",
+      "effective_at": "2026-01-02T00:00:00Z",
+      "payload": {
+        "reason": "Synthetic operator action"
+      }
+    },
+    {
+      "version": 1,
+      "event_id": "issuer_north:asset-007:suspend",
+      "issuer": "issuer_north",
+      "sequence": 15,
+      "asset_id": "asset-007",
+      "revision": 2,
+      "operation": "suspend",
+      "effective_at": "2026-01-02T00:00:00Z",
+      "payload": {
+        "reason": "Synthetic operator action"
+      }
+    },
+    {
+      "version": 1,
+      "event_id": "issuer_north:asset-008:suspend",
+      "issuer": "issuer_north",
+      "sequence": 16,
+      "asset_id": "asset-008",
+      "revision": 2,
+      "operation": "suspend",
+      "effective_at": "2026-01-02T00:00:00Z",
+      "payload": {
+        "reason": "Synthetic operator action"
+      }
+    },
+    {
+      "version": 1,
+      "event_id": "issuer_south:asset-002:suspend",
+      "issuer": "issuer_south",
+      "sequence": 14,
+      "asset_id": "asset-002",
+      "revision": 2,
+      "operation": "suspend",
+      "effective_at": "2026-01-02T00:00:00Z",
+      "payload": {
+        "reason": "Synthetic operator action"
+      }
+    },
+    {
+      "version": 1,
+      "event_id": "issuer_south:asset-003:suspend",
+      "issuer": "issuer_south",
+      "sequence": 15,
+      "asset_id": "asset-003",
+      "revision": 2,
+      "operation": "suspend",
+      "effective_at": "2026-01-02T00:00:00Z",
+      "payload": {
+        "reason": "Synthetic operator action"
+      }
+    },
+    {
+      "version": 1,
+      "event_id": "issuer_south:asset-004:suspend",
+      "issuer": "issuer_south",
+      "sequence": 16,
+      "asset_id": "asset-004",
+      "revision": 2,
+      "operation": "suspend",
+      "effective_at": "2026-01-02T00:00:00Z",
+      "payload": {
+        "reason": "Synthetic operator action"
+      }
+    },
+    {
+      "version": 1,
+      "event_id": "issuer_south:asset-010:suspend",
+      "issuer": "issuer_south",
+      "sequence": 17,
+      "asset_id": "asset-010",
+      "revision": 2,
+      "operation": "suspend",
+      "effective_at": "2026-01-02T00:00:00Z",
+      "payload": {
+        "reason": "Synthetic operator action"
+      }
+    },
+    {
+      "version": 1,
+      "event_id": "issuer_south:asset-011:suspend",
+      "issuer": "issuer_south",
+      "sequence": 18,
+      "asset_id": "asset-011",
+      "revision": 2,
+      "operation": "suspend",
+      "effective_at": "2026-01-02T00:00:00Z",
+      "payload": {
+        "reason": "Synthetic operator action"
+      }
+    },
+    {
+      "version": 1,
+      "event_id": "issuer_south:asset-012:suspend",
+      "issuer": "issuer_south",
+      "sequence": 19,
+      "asset_id": "asset-012",
+      "revision": 2,
+      "operation": "suspend",
+      "effective_at": "2026-01-02T00:00:00Z",
+      "payload": {
+        "reason": "Synthetic operator action"
+      }
+    },
+    {
+      "version": 1,
+      "event_id": "issuer_south:asset-013:suspend",
+      "issuer": "issuer_south",
+      "sequence": 20,
+      "asset_id": "asset-013",
+      "revision": 2,
+      "operation": "suspend",
+      "effective_at": "2026-01-02T00:00:00Z",
+      "payload": {
+        "reason": "Synthetic operator action"
+      }
+    },
+    {
+      "version": 1,
+      "event_id": "issuer_north:asset-013:register",
+      "issuer": "issuer_north",
+      "sequence": 17,
+      "asset_id": "asset-013",
+      "revision": 1,
+      "operation": "register",
+      "effective_at": "2026-04-05T00:00:00Z",
+      "payload": {
+        "title": "Synthetic standardized comparison dataset",
+        "holder": "holder_alpha",
+        "dataset_fingerprint": "db60603c3a3fa5d40b3ee8d387592887381089af0e565a4ce1589cb499964a51",
+        "scope": {
+          "purposes": [
+            "research"
+          ],
+          "regions": [
+            "CN"
+          ],
+          "rights": [
+            "hold",
+            "process"
+          ],
+          "expires_at": "2027-01-01T00:00:00Z"
+        },
+        "evidence": [
+          {
+            "kind": "synthetic_agreement",
+            "sha256": "ff43e4e4eaa2c05cb725997bfe6ac6bd070806e88e0a54697a81c7acb670c6b1"
+          }
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "event_id": "issuer_north:asset-013:suspend",
+      "issuer": "issuer_north",
+      "sequence": 18,
+      "asset_id": "asset-013",
+      "revision": 2,
+      "operation": "suspend",
+      "effective_at": "2026-04-06T00:00:00Z",
+      "payload": {
+        "reason": "Synthetic operator action"
+      }
+    },
+    {
+      "version": 1,
+      "event_id": "issuer_north:asset-014:register",
+      "issuer": "issuer_north",
+      "sequence": 19,
+      "asset_id": "asset-014",
+      "revision": 1,
+      "operation": "register",
+      "effective_at": "2026-04-05T00:00:00Z",
+      "payload": {
+        "title": "Synthetic standardized comparison dataset",
+        "holder": "holder_alpha",
+        "dataset_fingerprint": "bd915864fa5669d97e2cb8a657e0e8a7f17a2bc6992acf3b3ccbd2c097a3ce37",
+        "scope": {
+          "purposes": [
+            "research"
+          ],
+          "regions": [
+            "CN"
+          ],
+          "rights": [
+            "hold",
+            "process"
+          ],
+          "expires_at": "2027-01-01T00:00:00Z"
+        },
+        "evidence": [
+          {
+            "kind": "synthetic_agreement",
+            "sha256": "c8b65133233823a18f629e0a97eed237f7d2cd8c40ae8a0592c71f36d90dfc84"
+          }
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "event_id": "issuer_north:asset-014:suspend",
+      "issuer": "issuer_north",
+      "sequence": 20,
+      "asset_id": "asset-014",
+      "revision": 2,
+      "operation": "suspend",
+      "effective_at": "2026-04-06T00:00:00Z",
+      "payload": {
+        "reason": "Synthetic operator action"
+      }
+    },
+    {
+      "version": 1,
+      "event_id": "issuer_north:asset-015:register",
+      "issuer": "issuer_north",
+      "sequence": 21,
+      "asset_id": "asset-015",
+      "revision": 1,
+      "operation": "register",
+      "effective_at": "2026-04-05T00:00:00Z",
+      "payload": {
+        "title": "Synthetic standardized comparison dataset",
+        "holder": "holder_alpha",
+        "dataset_fingerprint": "57dced25d4976142e2cd2e7857a71e93e9e1366905e2547c38179b2e339509fe",
+        "scope": {
+          "purposes": [
+            "research"
+          ],
+          "regions": [
+            "CN"
+          ],
+          "rights": [
+            "hold",
+            "process"
+          ],
+          "expires_at": "2027-01-01T00:00:00Z"
+        },
+        "evidence": [
+          {
+            "kind": "synthetic_agreement",
+            "sha256": "cf37d4733db9f072da1e0a0231b4588c862132be468dbe5b1512e770e2c25148"
+          }
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "event_id": "issuer_north:asset-015:suspend",
+      "issuer": "issuer_north",
+      "sequence": 22,
+      "asset_id": "asset-015",
+      "revision": 2,
+      "operation": "suspend",
+      "effective_at": "2026-04-06T00:00:00Z",
+      "payload": {
+        "reason": "Synthetic operator action"
+      }
+    },
+    {
+      "version": 1,
+      "event_id": "issuer_north:asset-016:register",
+      "issuer": "issuer_north",
+      "sequence": 23,
+      "asset_id": "asset-016",
+      "revision": 1,
+      "operation": "register",
+      "effective_at": "2026-04-05T00:00:00Z",
+      "payload": {
+        "title": "Synthetic standardized comparison dataset",
+        "holder": "holder_alpha",
+        "dataset_fingerprint": "18e042e0406af6604f831cd02dd931258c845d4f60c9d8f0cc30a7c9798b5538",
+        "scope": {
+          "purposes": [
+            "research"
+          ],
+          "regions": [
+            "CN"
+          ],
+          "rights": [
+            "hold",
+            "process"
+          ],
+          "expires_at": "2027-01-01T00:00:00Z"
+        },
+        "evidence": [
+          {
+            "kind": "synthetic_agreement",
+            "sha256": "4b1c29a3cfdf0f738c5626565736525ce71ff4f96cd70932eef7c15a6809559e"
+          }
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "event_id": "issuer_north:asset-016:suspend",
+      "issuer": "issuer_north",
+      "sequence": 24,
+      "asset_id": "asset-016",
+      "revision": 2,
+      "operation": "suspend",
+      "effective_at": "2026-04-06T00:00:00Z",
+      "payload": {
+        "reason": "Synthetic operator action"
+      }
+    },
+    {
+      "version": 1,
+      "event_id": "issuer_north:asset-017:register",
+      "issuer": "issuer_north",
+      "sequence": 25,
+      "asset_id": "asset-017",
+      "revision": 1,
+      "operation": "register",
+      "effective_at": "2026-04-05T00:00:00Z",
+      "payload": {
+        "title": "Synthetic standardized comparison dataset",
+        "holder": "holder_alpha",
+        "dataset_fingerprint": "a3c037158f0f37836fd7a1bbde0eb93f181c5dbc11b3023084687f2d684aa9c8",
+        "scope": {
+          "purposes": [
+            "research"
+          ],
+          "regions": [
+            "CN"
+          ],
+          "rights": [
+            "hold",
+            "process"
+          ],
+          "expires_at": "2027-01-01T00:00:00Z"
+        },
+        "evidence": [
+          {
+            "kind": "synthetic_agreement",
+            "sha256": "ce35cc6b6e81f11a43ec5592e2f45fb4b72cb7bfc828ab4ce4118953f8c96fc7"
+          }
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "event_id": "issuer_north:asset-017:suspend",
+      "issuer": "issuer_north",
+      "sequence": 26,
+      "asset_id": "asset-017",
+      "revision": 2,
+      "operation": "suspend",
+      "effective_at": "2026-04-06T00:00:00Z",
+      "payload": {
+        "reason": "Synthetic operator action"
+      }
+    },
+    {
+      "version": 1,
+      "event_id": "issuer_north:asset-018:register",
+      "issuer": "issuer_north",
+      "sequence": 27,
+      "asset_id": "asset-018",
+      "revision": 1,
+      "operation": "register",
+      "effective_at": "2026-04-05T00:00:00Z",
+      "payload": {
+        "title": "Synthetic standardized comparison dataset",
+        "holder": "holder_alpha",
+        "dataset_fingerprint": "d100caa9b0c5bc86401f8d85f7931fb8337f70fcaf336713bb4ba7c473df21f1",
+        "scope": {
+          "purposes": [
+            "research"
+          ],
+          "regions": [
+            "CN"
+          ],
+          "rights": [
+            "hold",
+            "process"
+          ],
+          "expires_at": "2027-01-01T00:00:00Z"
+        },
+        "evidence": [
+          {
+            "kind": "synthetic_agreement",
+            "sha256": "b5283b09d93a8f2a4ead2a697160f4dc640261bf895b5fcf75bad43f5d08b884"
+          }
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "event_id": "issuer_north:asset-018:suspend",
+      "issuer": "issuer_north",
+      "sequence": 28,
+      "asset_id": "asset-018",
+      "revision": 2,
+      "operation": "suspend",
+      "effective_at": "2026-04-06T00:00:00Z",
+      "payload": {
+        "reason": "Synthetic operator action"
+      }
+    },
+    {
+      "version": 1,
+      "event_id": "issuer_south:asset-014:register",
+      "issuer": "issuer_south",
+      "sequence": 21,
+      "asset_id": "asset-014",
+      "revision": 1,
+      "operation": "register",
+      "effective_at": "2026-04-05T00:00:00Z",
+      "payload": {
+        "title": "Synthetic standardized comparison dataset",
+        "holder": "holder_beta",
+        "dataset_fingerprint": "c7a53234d7593722ee28dcdb1748817abc44360379d0eeea9b5edd7705f4f435",
+        "scope": {
+          "purposes": [
+            "research"
+          ],
+          "regions": [
+            "CN"
+          ],
+          "rights": [
+            "hold",
+            "process"
+          ],
+          "expires_at": "2027-01-01T00:00:00Z"
+        },
+        "evidence": [
+          {
+            "kind": "synthetic_agreement",
+            "sha256": "ec1829076bf7c9753b6fe756cfc93261bb37f98b208ab772d8d313801289dfb3"
+          }
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "event_id": "issuer_south:asset-015:register",
+      "issuer": "issuer_south",
+      "sequence": 22,
+      "asset_id": "asset-015",
+      "revision": 1,
+      "operation": "register",
+      "effective_at": "2026-04-05T00:00:00Z",
+      "payload": {
+        "title": "Synthetic standardized comparison dataset",
+        "holder": "holder_beta",
+        "dataset_fingerprint": "696fa0a77c586561945da002212d563d0b38995c73540726f6e2662d0cd231d7",
+        "scope": {
+          "purposes": [
+            "research"
+          ],
+          "regions": [
+            "CN"
+          ],
+          "rights": [
+            "hold",
+            "process"
+          ],
+          "expires_at": "2027-01-01T00:00:00Z"
+        },
+        "evidence": [
+          {
+            "kind": "synthetic_agreement",
+            "sha256": "79eb934065f2f8410d1dc243cef7375a509921cbc07b0a743141e4adc5d81c76"
+          }
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "event_id": "issuer_south:asset-016:register",
+      "issuer": "issuer_south",
+      "sequence": 23,
+      "asset_id": "asset-016",
+      "revision": 1,
+      "operation": "register",
+      "effective_at": "2026-04-05T00:00:00Z",
+      "payload": {
+        "title": "Synthetic standardized comparison dataset",
+        "holder": "holder_beta",
+        "dataset_fingerprint": "311eb6f5d664d5d29bdd23c59ef3129e1c820df832089eb8368f3cd93575033e",
+        "scope": {
+          "purposes": [
+            "research"
+          ],
+          "regions": [
+            "CN"
+          ],
+          "rights": [
+            "hold",
+            "process"
+          ],
+          "expires_at": "2027-01-01T00:00:00Z"
+        },
+        "evidence": [
+          {
+            "kind": "synthetic_agreement",
+            "sha256": "b023cbbaf6bcf3bb35e0560fa394d9605fdea01fb65e4b887394ba43f25b9b78"
+          }
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "event_id": "issuer_south:asset-017:register",
+      "issuer": "issuer_south",
+      "sequence": 24,
+      "asset_id": "asset-017",
+      "revision": 1,
+      "operation": "register",
+      "effective_at": "2026-04-05T00:00:00Z",
+      "payload": {
+        "title": "Synthetic standardized comparison dataset",
+        "holder": "holder_beta",
+        "dataset_fingerprint": "113a621e5fb612c7d028f6e5c2925a656398e42690fe771a325b28c677e60786",
+        "scope": {
+          "purposes": [
+            "research"
+          ],
+          "regions": [
+            "CN"
+          ],
+          "rights": [
+            "hold",
+            "process"
+          ],
+          "expires_at": "2027-01-01T00:00:00Z"
+        },
+        "evidence": [
+          {
+            "kind": "synthetic_agreement",
+            "sha256": "bd323daa5861ffe87848a2e77744825ddb1d7a1c430ef73d9397752a50bf9dce"
+          }
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "event_id": "issuer_south:asset-018:register",
+      "issuer": "issuer_south",
+      "sequence": 25,
+      "asset_id": "asset-018",
+      "revision": 1,
+      "operation": "register",
+      "effective_at": "2026-04-05T00:00:00Z",
+      "payload": {
+        "title": "Synthetic standardized comparison dataset",
+        "holder": "holder_beta",
+        "dataset_fingerprint": "706652b8523d215c55cb7e42775b78310e1efc5fb8c6cf41e2cf20bd745777f9",
+        "scope": {
+          "purposes": [
+            "research"
+          ],
+          "regions": [
+            "CN"
+          ],
+          "rights": [
+            "hold",
+            "process"
+          ],
+          "expires_at": "2027-01-01T00:00:00Z"
+        },
+        "evidence": [
+          {
+            "kind": "synthetic_agreement",
+            "sha256": "1568cdfdc72a66859d235f2d512bdaa9a8a0dc440b1623f97bf7dc50a6014c80"
+          }
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "event_id": "issuer_south:asset-019:register",
+      "issuer": "issuer_south",
+      "sequence": 26,
+      "asset_id": "asset-019",
+      "revision": 1,
+      "operation": "register",
+      "effective_at": "2026-04-05T00:00:00Z",
+      "payload": {
+        "title": "Synthetic standardized comparison dataset",
+        "holder": "holder_beta",
+        "dataset_fingerprint": "47753e23b211aedc68dc367c1ee106f1fa06bd311d8cae4e3c204574b21d6ad4",
+        "scope": {
+          "purposes": [
+            "research"
+          ],
+          "regions": [
+            "CN"
+          ],
+          "rights": [
+            "hold",
+            "process"
+          ],
+          "expires_at": "2027-01-01T00:00:00Z"
+        },
+        "evidence": [
+          {
+            "kind": "synthetic_agreement",
+            "sha256": "5e83d9212f9073ba10d0d988b7fa2b8d647c2309783de1856cf5a66920007aa0"
+          }
+        ]
+      }
+    }
+  ],
+  "booked_at": "2026-07-01T09:00:00.000000Z",
+  "note": "Local synthetic registrations; no personal data.",
+  "observation": {
+    "holders": [
+      "holder_alpha",
+      "holder_beta"
+    ],
+    "periods": [
+      {
+        "observed_at": "2026-03-31T00:00:00Z",
+        "known_at": "2026-07-01T12:00:00Z"
+      },
+      {
+        "observed_at": "2026-06-30T00:00:00Z",
+        "known_at": "2026-07-01T12:00:00Z"
+      }
+    ]
+  }
+}

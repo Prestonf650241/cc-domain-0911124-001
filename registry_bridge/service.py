@@ -1,6 +1,8 @@
 import json
 
 from registry_bridge.errors import InvalidMessage
+from registry_bridge.analysis import comparison as comparison_module
+from registry_bridge.analysis.store import ComparisonArchive
 from registry_bridge.feeds import importer, receiver
 from registry_bridge.feeds.message import decode_json, integer, strict_object
 from registry_bridge.ledger import audit, issuers, leases
@@ -13,6 +15,7 @@ class RegistryService:
         self.store = store
         from registry_bridge.operations import Operations
         self.operations = Operations(store)
+        self.archive = ComparisonArchive(store)
         self.handlers = {
             'issuer.add': self.issuer_add,
             'issuer.list': self.issuer_list,
@@ -58,6 +61,11 @@ class RegistryService:
             'snapshot.create': self.snapshot_create,
             'snapshot.verify': self.snapshot_verify,
             'snapshot.compare': self.snapshot_compare,
+            'comparison.build': self.comparison_build,
+            'comparison.save': self.comparison_save,
+            'comparison.get': self.comparison_get,
+            'comparison.list': self.comparison_list,
+            'comparison.verify': self.comparison_verify,
         }
 
     def call(self, operation, parameters=None):
@@ -259,6 +267,42 @@ class RegistryService:
     def snapshot_compare(self, p):
         self.fields(p, ('left', 'right'))
         return exporting.compare_snapshots(**p)
+
+    def comparison_build(self, p):
+        self.fields(p, ('holders', 'periods'), ('issuers', 'title', 'actor'))
+        report, _weights = comparison_module.build_comparison(
+            self.store,
+            holders=p['holders'],
+            periods=p['periods'],
+            issuers=p.get('issuers'),
+            title=p.get('title'),
+            actor=p.get('actor', 'operator'),
+        )
+        return report
+
+    def comparison_save(self, p):
+        self.fields(p, ('holders', 'periods'), ('issuers', 'title', 'actor'))
+        report, _weights = comparison_module.build_comparison(
+            self.store,
+            holders=p['holders'],
+            periods=p['periods'],
+            issuers=p.get('issuers'),
+            title=p.get('title'),
+            actor=p.get('actor', 'operator'),
+        )
+        return self.archive.save(report, actor=p.get('actor', 'operator'))
+
+    def comparison_get(self, p):
+        self.fields(p, ('comparison_id',))
+        return self.archive.get(p['comparison_id'])
+
+    def comparison_list(self, p):
+        self.fields(p, (), ('limit',))
+        return self.archive.list(limit=p.get('limit', 100))
+
+    def comparison_verify(self, p):
+        self.fields(p, ('comparison_id',))
+        return self.archive.verify(p['comparison_id'])
 
     def execute_batch(self, requests, *, atomic=True):
         if not isinstance(requests, list) or len(requests) > 1000:

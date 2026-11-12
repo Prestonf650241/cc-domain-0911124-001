@@ -50,6 +50,9 @@ def parser():
     commands.add_parser('rebuild')
     demo = commands.add_parser('demo')
     demo.add_argument('--fixture', required=True)
+    availability = commands.add_parser('availability')
+    availability.add_argument('--fixture', required=True)
+    availability.add_argument('--save', action='store_true')
     return result
 
 
@@ -94,7 +97,59 @@ def dispatch(store, args):
         return service.call('system.rebuild')
     if args.command == 'demo':
         return run_demo(store, read_json(args.fixture))
+    if args.command == 'availability':
+        return run_availability(store, read_json(args.fixture), save=args.save)
     raise InvalidMessage('Unknown command')
+
+
+def run_availability(store, fixture, *, save=False):
+    import datetime as dt
+    if not isinstance(fixture, dict) or not {'issuers', 'messages', 'observation'} <= set(fixture):
+        raise InvalidMessage('Availability fixture requires issuers, messages and observation')
+    booked_at = fixture.get('booked_at')
+    if booked_at is not None:
+        instant = dt.datetime.fromisoformat(booked_at.replace('Z', '+00:00'))
+        store.clock = lambda: instant.isoformat(timespec='microseconds').replace('+00:00', 'Z')
+    service = RegistryService(store)
+    for issuer in fixture['issuers']:
+        service.call('issuer.add', issuer)
+    outcomes = []
+    for message in fixture['messages']:
+        outcomes.append(service.call('event.receive', {'message': message}))
+    if any(outcome['status'] not in {'accepted', 'duplicate'} for outcome in outcomes):
+        raise InvalidMessage('Availability fixture contains a rejected or conflicting message')
+    parameters = {
+        'holders': fixture['observation']['holders'],
+        'periods': fixture['observation']['periods'],
+    }
+    if save:
+        record = service.call('comparison.save', parameters)
+        return {
+            'comparison_id': record['comparison_id'],
+            'sha256': record['sha256'],
+            'reused': record['reused'],
+            'summary': summarize_comparison(record['report']),
+        }
+    report = service.call('comparison.build', parameters)
+    return summarize_comparison(report)
+
+
+def summarize_comparison(report):
+    return {
+        'sha256': report['sha256'],
+        'holders': report['holders'],
+        'reference_weights': report['reference_weights'],
+        'periods': [
+            {
+                'observed_at': period['observed_at'],
+                'known_at': period['known_at'],
+                'crude_ranking': period['crude_ranking'],
+                'standardized_ranking': period['standardized_ranking'],
+            }
+            for period in report['periods']
+        ],
+        'changes': report['changes'],
+    }
 
 
 def run_demo(store, fixture):
